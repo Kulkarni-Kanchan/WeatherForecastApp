@@ -1,0 +1,23 @@
+Given entry[] and exit[] arrays for N cars, find the maximum number of cars 
+present in the parking lot at any point in time.
+
+# Android Studio
+.gradle/
+.idea/
+*.iml
+
+# Build files
+build/
+app/build/
+
+# Local configuration
+local.properties
+
+# Generated files
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# APK files
+*.apk
+*.aab
